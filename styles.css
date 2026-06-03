@@ -1,0 +1,29 @@
+.flex-container {
+    background-color: lightyellow;
+}
+
+.flex-container, .left-links, .right-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-link {
+    margin: 5px auto;
+    padding:10px 20px;
+    background-color: white;
+    color: red;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.one, .two, .three, .four, .five, .six {
+    margin: 5px;
+    padding: 10px;
+    background-color: white;
+    color: blue;
+}
+
+.left-links, .right-links {
+    list-style-type: none;
+}
